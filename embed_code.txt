@@ -1,0 +1,8 @@
+Video URL:
+https://0rca0.github.io/player/?list=https://raw.githubusercontent.com/0rca0/c1efd26e8546ce7b/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://0rca0.github.io/player/?list=https://raw.githubusercontent.com/0rca0/c1efd26e8546ce7b/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Toonworld4all.me): https://user-images.lasyhost.tech/subtitles/48c4a3ed84c287e1f766d878d43eaafa.ass
